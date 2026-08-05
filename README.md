@@ -62,7 +62,7 @@ An AI-powered product concept for helping users reason about market data, tradin
 
 A SaaS-style booking product for salons and service businesses, focused on scheduling, staff workflows, availability, and owner-facing operations.
 
-**Tech stack:** Angular, TypeScript, Node.js, REST APIs, authentication, product prototyping  
+**Tech stack:** Angular,React, TypeScript, Node.js, Nest.JS, Next.js, REST APIs, authentication, product prototyping  
 **What it proves:** Ability to take a business idea from workflow design to a usable MVP with real product constraints.
 
 ### Coordinated Inauthentic Behaviour Detection Dashboard
