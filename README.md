@@ -20,7 +20,8 @@ My recent Angular demos follow two questions I keep running into when building i
 ## Community, talks & writing
 
 - **Angular Macedonia** — I founded the community, organize meetups, and teach hands-on workshops. [Meet the community](https://www.meetup.com/angular-macedonia/) · [Angular Mastery Bootcamp materials](https://github.com/Angular-Macedonia/angular-mastery-bootcamp)
-- **NG Belgrade Conf 2026 · Belgrade** — In my lightning talk on `NgOptimizedImage`, I used a before-and-after demo to show how image loading affects page performance. [Watch the talk](https://youtu.be/6rKsk3Py9Yg) · [Read my article](https://www.angularindepth.com/article/boost-your-applications-performance-with-ngoptimizedimage/) · [Explore the demo](https://github.com/KirilZafirov/ngOptimizedImage)
+- **NG Belgrade Conf 2026 · Belgrade** — In my lightning talk on `NgOptimizedImage`, I used a before-and-after demo to show how image loading affects page performance. [Watch the talk](https://youtu.be/6rKsk3Py9Yg) · [Conference demo](https://github.com/KirilZafirov/ngOptimizedImage)
+- **Angular.love · Boost Your Application’s Performance with NgOptimizedImage** — I built an image gallery and used Lighthouse to measure how changing image loading affected the page. [Read the article](https://angular.love/boost-your-applications-performance-with-ngoptimizedimage) · [Article source code](https://github.com/KirilZafirov/optimized-image)
 - **WhatTheStack · Skopje** — I spoke about Angular Signal Forms in 2026. At the 2024 Angular Day workshop at Base42, I taught a session on Signals, RxJS, and HTTP. [Signal Forms walkthrough](https://github.com/KirilZafirov/angular-signal-forms-demo) · [Angular Day workshop](https://42.mk/events/wts01-angular-day-full-angular-workshop)
 - **beer.js Skopje** — For my talk on managing page state with Angular Signals, I built two versions of a searchable table. Change a filter and follow what happens to pagination in each one. [Code and slides](https://github.com/KirilZafirov/ManagingStateWithSignals)
 
@@ -32,6 +33,6 @@ My recent Angular demos follow two questions I keep running into when building i
 
 **Atlas Retail Cart** — What if two tabs edit the same cart, or a client retries an update? Follow the request from React to an ASP.NET Core API backed by PostgreSQL to see how cart versions and idempotency keys handle both cases. [Explore the code and tests](https://github.com/KirilZafirov/store)
 
-Other performance demos include a [movie app](https://github.com/KirilZafirov/perf-optimizations) and a [responsive image gallery](https://github.com/KirilZafirov/optimized-image).
+More performance examples are in the [movie app demo](https://github.com/KirilZafirov/perf-optimizations).
 
 I’m open to remote senior frontend, backend, full-stack, and hands-on engineering lead roles. You can also reach me about workshops or speaking. [Get in touch on LinkedIn](https://www.linkedin.com/in/kiril-z/)
