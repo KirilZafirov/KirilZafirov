@@ -1,27 +1,37 @@
 # Kiril Zafirov
 
-I’m a senior software engineer based in North Macedonia. I’ve spent 10+ years building web applications, with Angular and TypeScript as my specialties. I’ve led frontend delivery, mentored engineers, and built features across React, Next.js, NestJS APIs, and PostgreSQL.
+I’m a senior software engineer in North Macedonia and the founder of Angular Macedonia. I’ve spent 10+ years building web applications, leading frontend delivery, and mentoring engineers.
 
-I founded Angular Macedonia, where I organize meetups and workshops. Some of my favorite talks start with a question you can answer by running the code.
+I work primarily with TypeScript and Angular. I’ve also built frontends with React and APIs that use relational databases such as PostgreSQL and document databases such as MongoDB.
 
-## Selected work
+## What I’m working on
 
-### 1. Tic-Tac-Toe with Angular Signals
+My recent Angular demos follow two questions I keep running into when building interfaces. How do you show someone exactly which field to fix after a server rejects a form? When one thing changes on screen, what actually needs to update? I use a team booking form to explore the first question and a zoneless game to explore the second.
 
-Can an Angular 17 game update the board, switch players, and keep score without loading Zone.js? I built this game to explore that question. Signals track turns and scores, while RxJS carries board updates. The live demo scored **94/100 for Lighthouse Performance on both mobile and desktop** in November 2026. [Play the game](https://kirilzafirov.github.io/tic-tac-toe/) · [Explore the code](https://github.com/KirilZafirov/tic-tac-toe)
+## Languages & tools
 
-### 2. Angular Signal Forms
+| Area | What I use |
+| --- | --- |
+| Languages | TypeScript and JavaScript are my strongest. I also use C# and SQL. |
+| Frontend | Angular, Signals, RxJS, React, Next.js |
+| Backend | Node.js, NestJS, ASP.NET Core |
+| Data | PostgreSQL, MongoDB |
 
-A team-booking form gets interesting when adding an attendee changes what’s required, company billing introduces new fields, or a submission fails. This demo lets you try those cases and compare an explicitly defined form with one rendered from configuration. The booking API is simulated so you can reproduce the rejection and retry locally. [View code and walkthrough](https://github.com/KirilZafirov/angular-signal-forms-demo)
+## Community, talks & writing
 
-### 3. Atlas Retail Cart
+- **Angular Macedonia** — I founded the community, organize meetups, and teach hands-on workshops. [Meet the community](https://www.meetup.com/angular-macedonia/) · [Angular Mastery Bootcamp materials](https://github.com/Angular-Macedonia/angular-mastery-bootcamp)
+- **NG Belgrade Conf 2026 · Belgrade** — In my lightning talk on `NgOptimizedImage`, I used a before-and-after demo to show how image loading affects page performance. [Watch the talk](https://youtu.be/6rKsk3Py9Yg) · [Read my article](https://www.angularindepth.com/article/boost-your-applications-performance-with-ngoptimizedimage/) · [Explore the demo](https://github.com/KirilZafirov/ngOptimizedImage)
+- **WhatTheStack · Skopje** — I spoke about Angular Signal Forms in 2026. At the 2024 Angular Day workshop at Base42, I taught a session on Signals, RxJS, and HTTP. [Signal Forms walkthrough](https://github.com/KirilZafirov/angular-signal-forms-demo) · [Angular Day workshop](https://42.mk/events/wts01-angular-day-full-angular-workshop)
+- **beer.js Skopje** — For my talk on managing page state with Angular Signals, I built two versions of a searchable table. Change a filter and follow what happens to pagination in each one. [Code and slides](https://github.com/KirilZafirov/ManagingStateWithSignals)
 
-A React storefront backed by ASP.NET Core and PostgreSQL. Cart versions and idempotency keys handle two tabs editing the same cart or a client retrying a request. [Explore the code and tests](https://github.com/KirilZafirov/store)
+## Workshops & engineering demos
 
-### 4. Managing Page State with Angular Signals
+**Tic-Tac-Toe with Angular Signals** — Follow a move from click to board update in an Angular 17 game running without Zone.js. The deployed game scored 94/100 for Lighthouse Performance in both the mobile and desktop runs in November 2026. [Play the game](https://kirilzafirov.github.io/tic-tac-toe/) · [Read the implementation](https://github.com/KirilZafirov/tic-tac-toe)
 
-For my beer.js Skopje talk, I used two versions of the same searchable, sortable table to show where page state can live. Follow what happens to pagination when someone changes a filter, then compare how the two implementations handle it. [Code and slides](https://github.com/KirilZafirov/ManagingStateWithSignals)
+**Angular Signal Forms** — Add two attendees, request a company invoice, then fix the second attendee’s email after the simulated API rejects it. [Try the walkthrough](https://github.com/KirilZafirov/angular-signal-forms-demo)
 
-**More Angular work:** [Image loading and priority](https://github.com/KirilZafirov/ngOptimizedImage) · [Movie app performance examples](https://github.com/KirilZafirov/perf-optimizations) · [Responsive image gallery](https://github.com/KirilZafirov/optimized-image)
+**Atlas Retail Cart** — What if two tabs edit the same cart, or a client retries an update? Follow the request from React to an ASP.NET Core API backed by PostgreSQL to see how cart versions and idempotency keys handle both cases. [Explore the code and tests](https://github.com/KirilZafirov/store)
 
-I’m open to remote senior frontend, backend, and full-stack engineering roles, as well as hands-on engineering leadership. Angular is my deepest specialty. I also build APIs and work with relational data. [Get in touch on LinkedIn](https://www.linkedin.com/in/kiril-z/)
+Other performance demos include a [movie app](https://github.com/KirilZafirov/perf-optimizations) and a [responsive image gallery](https://github.com/KirilZafirov/optimized-image).
+
+I’m open to remote senior frontend, backend, full-stack, and hands-on engineering lead roles. You can also reach me about workshops or speaking. [Get in touch on LinkedIn](https://www.linkedin.com/in/kiril-z/)
