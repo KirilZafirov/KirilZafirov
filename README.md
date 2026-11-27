@@ -12,7 +12,7 @@ Can an Angular 17 game update the board, switch players, and keep score without 
 
 ### 2. Angular Signal Forms
 
-A team-booking form gets interesting when adding an attendee changes what’s required, company billing introduces new fields, or a submission fails. This demo lets you try those cases and compare an explicitly defined form with one rendered from configuration. The booking API is simulated so you can reproduce the rejection and retry locally. [Explore the demo](https://github.com/KirilZafirov/angular-signal-forms-demo)
+A team-booking form gets interesting when adding an attendee changes what’s required, company billing introduces new fields, or a submission fails. This demo lets you try those cases and compare an explicitly defined form with one rendered from configuration. The booking API is simulated so you can reproduce the rejection and retry locally. [View code and walkthrough](https://github.com/KirilZafirov/angular-signal-forms-demo)
 
 ### 3. Atlas Retail Cart
 
@@ -24,4 +24,4 @@ For my beer.js Skopje talk, I used two versions of the same searchable, sortable
 
 **More Angular work:** [Image loading and priority](https://github.com/KirilZafirov/ngOptimizedImage) · [Movie app performance examples](https://github.com/KirilZafirov/perf-optimizations) · [Responsive image gallery](https://github.com/KirilZafirov/optimized-image)
 
-I’m open to remote **Senior Software Engineer** and **Engineering Lead** roles, especially where I can stay hands-on and own a feature from the interface through the API. [Get in touch on LinkedIn](https://www.linkedin.com/in/kiril-z/)
+I’m open to remote senior frontend, backend, and full-stack engineering roles, as well as hands-on engineering leadership. Angular is my deepest specialty. I also build APIs and work with relational data. [Get in touch on LinkedIn](https://www.linkedin.com/in/kiril-z/)
