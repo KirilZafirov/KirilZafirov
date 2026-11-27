@@ -14,7 +14,11 @@ Can an Angular 17 game update the board, switch players, and keep score without 
 
 A team-booking form gets interesting when adding an attendee changes what’s required, company billing introduces new fields, or a submission fails. This demo lets you try those cases and compare an explicitly defined form with one rendered from configuration. The booking API is simulated so you can reproduce the rejection and retry locally. [Explore the demo](https://github.com/KirilZafirov/angular-signal-forms-demo)
 
-### 3. Managing Page State with Angular Signals
+### 3. Atlas Retail Cart
+
+A React storefront backed by ASP.NET Core and PostgreSQL. Cart versions and idempotency keys handle two tabs editing the same cart or a client retrying a request. [Explore the code and tests](https://github.com/KirilZafirov/store)
+
+### 4. Managing Page State with Angular Signals
 
 For my beer.js Skopje talk, I used two versions of the same searchable, sortable table to show where page state can live. Follow what happens to pagination when someone changes a filter, then compare how the two implementations handle it. [Code and slides](https://github.com/KirilZafirov/ManagingStateWithSignals)
 
